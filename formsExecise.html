@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<body>
+    
+<head>
+  <title>Survey</title>
+</head>
+
+<body>
+
+<form>
+<fieldset>
+<legend>Customer Experience Survey</legend>
+<label for="store">Store Number</label>
+<select id="store"name="store"requiered>
+    <option value=""disabled selected hidden></option>
+    <option value="3109">3109</option>
+    <option value="2421">2421</option>
+    <option value="5357">5357</option>
+</select>
+<form>
+<fieldset>
+<legend>When you visited</legend>
+<label for="birthday">Date visited</label>
+<input type="date" id="birthday" name="birthday">
+<br>
+<label for="appt">Time</label>
+<input type="time" id="appt" name="appt">
+</fieldset>
+<label for="fname">Full Name:</label>
+<input type="text" id="fname" name="fname">
+<br>
+<label for="gmail">Email</label>
+<input type="text" name="mail">
+
+<form>
+<fieldset>
+<legend>How would you rate your level of satisfaction with your visit?</legend>
+<form action="/action_page.php">
+  <input type="radio" id="Satisfied" name="fav_language" value="Satisfied">
+  <label for="Satisfied">Satisfied</label>
+  <br>
+  <input type="radio" id="neither" name="fav_language" value="neither">
+  <label for="neither">Neither Satisfied nor Dissatisfied</label>
+  <br>
+  <input type="radio" id="Dissatisfied" name="fav_language" value="Dissatisfied">
+  <label for="Dissatisfied">Dissatisfied</label>
+</fieldset>
+
+<label for="Tell">Tell us about your experience:</label> 
+<br>
+<textarea id="w3review" name="w3review" rows="2" cols="20"></textarea>
+<br>
+<label for="Tell">Tell visited in the last month:</label>
+<br>
+<input type="text" id="fname" name="fname"> 
+<br> 
+<input type="checkbox" id="contact" name="contact" required>
+<label for="contact">
+Please check the box if you would be willing to be contacted about your experience
+</label>
+<br>
+<input type="submit" value="submit">
+</body>
+</html>
